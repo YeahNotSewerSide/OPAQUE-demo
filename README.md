@@ -25,10 +25,10 @@ login/finish    ──────────────►  KE3 (client_mac)
 | Layer | Technology |
 |-------|-----------|
 | OPAQUE server | [YeahNotSewerSide/OPAQUE](https://github.com/YeahNotSewerSide/OPAQUE) |
-| Backend | Axum 0.8, tokio, DashMap |
+| Backend | Axum, tokio, DashMap |
 | API docs | utoipa + Swagger UI (`/swagger-ui`) |
 | OPAQUE client | @noble/curves (ristretto255), @noble/hashes (HKDF, HMAC-SHA512) |
-| Frontend | Next.js 15, TypeScript, React 19 |
+| Frontend | Next.js, TypeScript, React |
 
 ## Running
 
