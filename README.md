@@ -5,7 +5,7 @@ Full-stack demo of the [OPAQUE](https://www.rfc-editor.org/rfc/rfc9807) password
 ## Architecture
 
 ```
-frontend (Next.js 15)          backend (Axum)
+frontend (Next.js)          backend (Axum)
 ─────────────────────          ──────────────
 register/start  ──────────────►  OPRF evaluate
                 ◄──────────────  evaluated element + server_pk
